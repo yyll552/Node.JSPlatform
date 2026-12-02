@@ -11,10 +11,21 @@ function createInMemoryDb() {
       { _id: '3', name: 'Carla White', job: 'QA Engineer' },
     ]],
     ['user', [
-      { _id: '4', name: 'Demo User', role: 'admin' },
+      {
+        _id: '1', username: 'text1', name: 'text1', role: 'admin',
+      },
+      {
+        _id: '2', username: 'text2', name: 'text2', role: 'user',
+      },
+      {
+        _id: '3', username: 'text2', name: 'text2', role: 'user',
+      },
+      {
+        _id: '4', username: 'text2', name: 'text2', role: 'moderator',
+      },
     ]],
   ]);
-  let idCounter = 5;
+  let idCounter = 11;
 
   const ensureCollection = (name) => {
     if (!collections.has(name)) {
